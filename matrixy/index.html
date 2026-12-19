@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Matrixy: a friendly, interactive linear algebra tool with step-by-step matrix computations.">
+  <meta name="theme-color" content="#7a5a1c">
+  <meta property="og:title" content="Matrixy">
+  <meta property="og:description" content="Matrixy: a friendly, interactive linear algebra tool with step-by-step matrix computations.">
+  <meta property="og:image" content="matrixy.png">
+  <link rel="apple-touch-icon" href="matrixy.png">
+  <title>Matrixy</title>
+  <link rel="icon" type="image/png" href="matrixy.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar wrap" aria-label="Main navigation">
+      <a class="brand" href="#/dashboard" aria-label="Matrixy home" title="Your friendly matrix buddy">
+        <img src="matrixy.png" alt="Matrixy logo" width="40" height="40">
+        <span>Matrixy</span>
+      </a>
+      <button class="menu-toggle secondary" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <div class="nav-content" id="primary-nav">
+        <div class="nav-links">
+          <a data-nav-route="#/dashboard" href="#/dashboard">Dashboard</a>
+          <a data-nav-route="#/solve-any" href="#/solve-any">Solve Any Problem</a>
+          <details class="tools-dropdown">
+            <summary aria-expanded="false" aria-haspopup="true" aria-controls="tool-menu">Tools <span aria-hidden="true">⌄</span></summary>
+            <div class="dropdown-menu" id="tool-menu"></div>
+          </details>
+          <a data-nav-route="#/learn" href="#/learn">Learn</a>
+          <a data-nav-route="#/history" href="#/history">History</a>
+          <a data-nav-route="#/about" href="#/about">About</a>
+        </div>
+        <button class="theme-toggle secondary" id="theme-toggle" type="button" aria-label="Switch color theme">Dark mode</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap page-wrap" id="app" tabindex="-1" aria-live="polite"></main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span class="footer-brand"><img src="matrixy.png" alt="Matrixy logo" width="24" height="24">
+        <span>© 2026 Matrixy · MATH 018 Long Exam 2</span></span>
+    </div>
+  </footer>
+
+  <script src="js/steps.js"></script>
+  <script src="js/linalg.js"></script>
+  <script src="js/tools/calculator.js"></script>
+  <script src="js/tools/solver.js"></script>
+  <script src="js/tools/eigen.js"></script>
+  <script src="js/tools/transform.js"></script>
+  <script src="js/tools/imagelab.js"></script>
+  <script src="js/tools/pagerank.js"></script>
+  <script src="js/tools/regression.js"></script>
+  <script src="js/tools/solveany.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
